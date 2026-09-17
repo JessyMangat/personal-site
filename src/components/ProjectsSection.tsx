@@ -29,7 +29,7 @@ export function ProjectsSection({ setTextRef }: ProjectsSectionProps) {
               rel="noopener noreferrer"
               className="group block cursor-pointer rounded-2xl border border-fg/10 bg-bg/60 px-5 py-4 text-left backdrop-blur-md transition-colors hover:border-fg/25"
             >
-              <div className="flex items-baseline justify-between gap-4">
+              <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5">
                 <span
                   ref={setTextRef(FIRST_TEXT_REF + 1 + index)}
                   style={litTextStyle(NAME_REST_COLOR)}

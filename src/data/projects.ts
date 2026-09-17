@@ -6,4 +6,9 @@ export const PROJECTS: Project[] = [
     description: 'A daily film puzzle: guess the movie from its redacted file.',
     url: 'https://www.reeldacted.com',
   },
+  {
+    name: 'PR Checklist',
+    description: 'A Chrome extension that adds a draggable review checklist to any pull request.',
+    url: 'https://github.com/JessyMangat/pr-checklist',
+  },
 ]
