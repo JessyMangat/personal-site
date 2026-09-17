@@ -19,3 +19,9 @@ export interface Bounds {
   yMin: number
   yMax: number
 }
+
+export interface Project {
+  name: string
+  description: string
+  url: string
+}

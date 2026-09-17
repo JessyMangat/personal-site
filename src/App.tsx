@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { CursorHalo } from './components/CursorHalo'
 import { Hero } from './components/Hero'
+import { ProjectsSection } from './components/ProjectsSection'
 import { SkillScatter } from './components/SkillScatter'
 import { SkillTray } from './components/SkillTray'
 import { useCursorLight } from './hooks/useCursorLight'
@@ -19,6 +20,7 @@ function App() {
 
       <div className="relative z-10 flex min-h-svh flex-col items-center px-6 pt-[16vh] text-center pointer-events-none">
         <Hero setTextRef={setTextRef} />
+        <ProjectsSection setTextRef={setTextRef} />
         <SkillTray ref={trayRef} skills={skills} />
       </div>
     </main>

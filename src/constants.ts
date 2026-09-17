@@ -3,6 +3,7 @@ export const HERO_TITLE = 'Senior Software Developer · Toronto, ON'
 export const GITHUB_URL = 'https://github.com/JessyMangat'
 export const GITHUB_LABEL = 'github.com/JessyMangat'
 export const CONTACT_LABEL = 'Get in touch'
+export const PROJECTS_HEADING = 'Things I’m working on'
 
 export const HALO_RADIUS_PX = 640
 export const HALO_OPACITY = 0.16
