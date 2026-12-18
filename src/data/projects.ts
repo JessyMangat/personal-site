@@ -11,4 +11,9 @@ export const PROJECTS: Project[] = [
     description: 'A Chrome extension that adds a draggable review checklist to any pull request.',
     url: 'https://github.com/JessyMangat/pr-checklist',
   },
+  {
+    name: 'Alfstra',
+    description: 'A private, invite-only app. Alfie’s coming soon.',
+    url: 'https://www.alfstra.com',
+  },
 ]
